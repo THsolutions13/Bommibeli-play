@@ -2,6 +2,13 @@
 
 Klassinen 2D-sokkelopommipeli, toteutettu Godot 4.7:llä (GDScript).
 
+## Pelaa ja lataa
+
+- **Pelaa selaimessa (PC, Mac, Linux, Android, iPad):** https://thsolutions13.github.io/Bommibeli-play/
+- **Lataa Windows- ja Linux-versiot (GitHub Releases):** https://github.com/THsolutions13/Bommibeli-play/releases/latest
+  - **Windows:** pura `Bommibeli_Windows.zip` ja käynnistä `Bommibeli.exe`
+  - **Linux:** pura `Bommibeli_Linux.zip`, anna suoritusoikeus `chmod +x Bommibeli.x86_64` ja käynnistä `./Bommibeli.x86_64`
+
 ## Tila
 
 Valmis testattavaksi — Aloitusvalikko + näppäinasettelu (Setup), 2 valmista maailmaa (`1-1`–`1-5` ja `2-1`–`2-7` Käpypeikko) + 3. maan testikenttä `3-1` (16-bit grafiikkaparannus!), luutalentomaali sekä Web (PC + Android/iPad), Windows ja Linux -tuki.
