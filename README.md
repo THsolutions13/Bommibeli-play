@@ -4,8 +4,8 @@ Klassinen 2D-sokkelopommipeli, toteutettu Godot 4.7:llä (GDScript).
 
 ## Pelaa ja lataa
 
-- **Pelaa selaimessa (PC, Mac, Linux, Android, iPad):** https://thsolutions13.github.io/Bommibeli-play/
-- **Lataa Windows- ja Linux-versiot (GitHub Releases):** https://github.com/THsolutions13/Bommibeli-play/releases/latest
+- **Pelaa selaimessa (PC, Mac, Linux, Android, iPad):** https://tthsolutions.github.io/Bommibeli-play/
+- **Lataa Windows- ja Linux-versiot (GitHub Releases):** https://github.com/TTHSolutions/Bommibeli-play/releases/latest
   - **Windows:** pura `Bommibeli_Windows.zip` ja käynnistä `Bommibeli.exe`
   - **Linux:** pura `Bommibeli_Linux.zip`, anna suoritusoikeus `chmod +x Bommibeli.x86_64` ja käynnistä `./Bommibeli.x86_64`
 
